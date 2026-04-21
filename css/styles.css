@@ -508,7 +508,7 @@ img {
 .footer-container {
   display: flex;
   align-items: baseline;
-  gap: 120px;
+  /* gap: 120px; */
 }
 
 .footer-logo {
@@ -528,8 +528,9 @@ img {
   max-width: 264px;
 }
 
-/* .footer-social {
-} */
+.footer-social {
+  margin-left: 120px;
+}
 
 .footer-social-text {
   font-weight: 500;
@@ -694,6 +695,9 @@ img {
 }
 
 .modal-close-button {
+  display: flex;
+  justify-content: center;
+  align-items: center;
   position: absolute;
   top: 24px;
   right: 24px;
@@ -738,6 +742,10 @@ img {
 
 .modal-field {
   margin-bottom: 8px;
+}
+
+.modal-textarea-field {
+  margin-bottom: 16px;
 }
 
 .modal-field-wrapper {
@@ -819,13 +827,13 @@ img {
   letter-spacing: 0.04em;
   color: var(--light-slate);
   /* position: relative; */
+}
 
-  a {
-    line-height: 1.33;
-    text-decoration: underline;
-    text-decoration-skip-ink: none;
-    color: var(--iris);
-  }
+.privacy-policy {
+  line-height: 1.33;
+  text-decoration: underline;
+  text-decoration-skip-ink: none;
+  color: var(--iris);
 }
 
 .check-mark {
