@@ -439,6 +439,7 @@
             growth solutions.
           </p>
         </div>
+
         <div class="footer-social">
           <p class="footer-social-text">Social media</p>
           <ul class="footer-social-list">
@@ -472,7 +473,89 @@
             </li>
           </ul>
         </div>
+
+        <div class="footer-subscribe">
+          <p class="footer-subscribe-text">Subscribe</p>
+          <form class="footer-form">
+            <label aria-label="Footer-email">
+              <input
+                type="email"
+                name="footer-email"
+                class="footer-form-input"
+                placeholder="E-mail"
+                id="footer-email"
+              />
+            </label>
+            <button type="submit" class="footer-form-button">
+              Subscribe
+              <svg class="footer-button-icon" width="24" height="24">
+                <use href="./images/icons.svg#send"></use>
+              </svg>
+            </button>
+          </form>
+        </div>
       </div>
     </footer>
+
+    <div class="backdrop">
+      <div class="modal">
+        <button type="button" class="modal-close-button">
+          <svg class="modal-close-icon" width="8" height="8">
+            <use href="./images/icons.svg#close"></use>
+          </svg>
+        </button>
+        <h2 class="modal-title">Leave your contacts and we will call you back</h2>
+        <form class="modal-form">
+          <div class="modal-field">
+            <label for="user-name" class="modal-label"> Name </label>
+            <div class="modal-field-wrapper">
+              <input type="text" name="user-name" class="modal-input" id="user-name" required />
+              <svg class="modal-input-icon" width="18" height="24">
+                <use href="./images/icons.svg#person"></use>
+              </svg>
+            </div>
+          </div>
+          <div class="modal-field">
+            <label for="user-phone" class="modal-label"> Phone </label>
+            <div class="modal-field-wrapper">
+              <input type="bel" name="user-phone" class="modal-input" id="user-phone" required />
+              <svg class="modal-input-icon" width="18" height="24">
+                <use href="./images/icons.svg#phone"></use>
+              </svg>
+            </div>
+          </div>
+          <div class="modal-field">
+            <label for="user-email" class="modal-label"> Email </label>
+            <div class="modal-field-wrapper">
+              <input type="email" name="user-email" class="modal-input" id="user-email" />
+              <svg class="modal-input-icon" width="18" height="24">
+                <use href="./images/icons.svg#email"></use>
+              </svg>
+            </div>
+          </div>
+          <div class="modal-field">
+            <label for="user-comment" class="modal-label">Comment</label>
+            <textarea
+              class="modal-input modal-textarea"
+              name="comment"
+              placeholder="Text input"
+              id="user-comment"
+            ></textarea>
+          </div>
+          <div class="modal-checkbox-wrap">
+            <input type="checkbox" name="policy" id="policy" class="modal-check visually-hidden" />
+            <label for="policy" class="modal-check-label"
+              ><span class="check-mark">
+                <svg class="check-icon" width="10" height="8">
+                  <use href="./images/icons.svg#check"></use>
+                </svg> </span
+              >I accept the terms and conditions of the&nbsp;
+              <a href="/" class="privacy-policy">Privacy Policy</a>
+            </label>
+          </div>
+          <button type="submit" class="modal-button">Send</button>
+        </form>
+      </div>
+    </div>
   </body>
 </html>
